@@ -1,0 +1,97 @@
+{
+  "configVersion": 1,
+  "timestamp": 1766957424811,
+  "index": "/pec4_mfernandezgr/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pec4_mfernandezgr/favicon.ico",
+        "/pec4_mfernandezgr/index.html",
+        "/pec4_mfernandezgr/main-6SAOEZR5.js",
+        "/pec4_mfernandezgr/manifest.webmanifest",
+        "/pec4_mfernandezgr/polyfills-B6TNHZQ6.js",
+        "/pec4_mfernandezgr/styles-X4J3AQVE.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pec4_mfernandezgr/assets/uoc_masterbrand_3linies_positiu.png",
+        "/pec4_mfernandezgr/icons/icon-128x128.png",
+        "/pec4_mfernandezgr/icons/icon-144x144.png",
+        "/pec4_mfernandezgr/icons/icon-152x152.png",
+        "/pec4_mfernandezgr/icons/icon-192x192.png",
+        "/pec4_mfernandezgr/icons/icon-384x384.png",
+        "/pec4_mfernandezgr/icons/icon-512x512.png",
+        "/pec4_mfernandezgr/icons/icon-72x72.png",
+        "/pec4_mfernandezgr/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "picsum-api",
+      "patterns": [
+        "https:\\/\\/picsum\\.photos\\/v2\\/list",
+        "https:\\/\\/picsum\\.photos\\/id\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 50,
+      "maxAge": 86400000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/pec4_mfernandezgr/assets/uoc_masterbrand_3linies_positiu.png": "3690f1688f60318e6d4269c8876349e8ee843a6a",
+    "/pec4_mfernandezgr/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/pec4_mfernandezgr/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/pec4_mfernandezgr/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/pec4_mfernandezgr/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/pec4_mfernandezgr/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/pec4_mfernandezgr/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/pec4_mfernandezgr/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/pec4_mfernandezgr/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/pec4_mfernandezgr/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/pec4_mfernandezgr/index.html": "009877bdf9c29dd196c03db31eada8cb298c9877",
+    "/pec4_mfernandezgr/main-6SAOEZR5.js": "c129c0a800106f25defc1f2ff41627139e4148fd",
+    "/pec4_mfernandezgr/manifest.webmanifest": "b4ea9fb0a17db4b70028f116483c786b6cda86c5",
+    "/pec4_mfernandezgr/polyfills-B6TNHZQ6.js": "bf76ac291d7f51c1139b7edcf86b359a30c08c64",
+    "/pec4_mfernandezgr/styles-X4J3AQVE.css": "9bf5fcc3348c279b4e8ad4c2a7e81773ca83b7d7"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
